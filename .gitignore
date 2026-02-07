@@ -1,0 +1,91 @@
+# Unreal Engine 5 .gitignore template
+
+#LFS
+Assets/
+Content/
+
+# Build artifacts
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.~
+temp/
+
+# User-specific settings
+Config/DefaultEditorUserSettings.ini
+Config/DefaultGameUserSettings.ini
+Config/DefaultInput.ini
+Config/DefaultScalability.ini
+Config/DefaultEngine.ini
+Config/DefaultGame.ini
+Config/DefaultHardware.ini
+Config/DefaultDeviceProfiles.ini
+Config/DefaultMediaPlayer.ini
+Config/DefaultRuntimeOptions.ini
+Config/DefaultGameplayTags.ini
+Config/DefaultGameMode.ini
+Config/DefaultAI.ini
+Config/DefaultPhysics.ini
+Config/DefaultRenderSettings.ini
+Config/DefaultEditorPerProjectUserSettings.ini
+
+# Source control files
+.gitattributes
+.gitkeep
+
+# Other generated files
+*.VC.db
+*.sdf
+*.suo
+*.user
+*.pidb
+*.pdb
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.manifest
+*.ipch
+*.aps
+*.ncb
+*.opensdf
+*.opendb
+*.res
+*.tlog
+*.lastbuildstate
+*.cache
+*.generate.*
+*.lock
+*.asset
+*.uasset.meta
+*.umap.meta
+*.ini.meta
+
+# Mac specific files
+.DS_Store
+
+# Windows specific files
+Thumbs.db
+
+# Linux specific files
+*~
+#*#
+.#*
+*.swp
+.fuse_hidden*
+.Trash-*
+.nfs*
